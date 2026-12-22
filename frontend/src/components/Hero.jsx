@@ -22,6 +22,14 @@ function Hero() {
         >
           How it works
         </a>
+        <a
+          href="#explore"
+          className="bg-indigo-600 text-white
+        px-6 py-3 rounded-lg
+        hover:bg-indigo-700"
+        >
+          Explore Skills
+        </a>
       </div>
     </section>
   );

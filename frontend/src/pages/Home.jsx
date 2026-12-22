@@ -2,7 +2,7 @@ import NavBar from "../components/Navbar";
 import Hero from "../components/Hero";
 import FeatureCard from "../components/FeatureCard";
 import Footer from "../components/Footer";
-
+import Explore from "./Explore";
 function Home() {
   const features = [
     {
@@ -45,6 +45,7 @@ function Home() {
           ))}
         </div>
       </section>
+      <Explore />
       <Footer />
     </>
   );

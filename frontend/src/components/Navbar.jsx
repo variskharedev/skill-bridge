@@ -7,6 +7,9 @@ function Navbar() {
           <div className="hidden md:flex gap-6 text-gray-600">
             <a href="#home">Home</a>
             <a href="#how-it-works">How it works</a>
+            <a href="#explore" className="hover:text-indigo-600">
+              Explore Skills
+            </a>
           </div>
           <button className="bg-indigo-600 text-white px-5 py-2 rounded-lg hover:bg-indigo-700">
             Login
