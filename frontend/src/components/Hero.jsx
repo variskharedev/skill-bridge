@@ -12,10 +12,12 @@ function Hero() {
       </p>
 
       <div className="mt-8 flex flex-wrap justify-center gap-4">
-        <button className="bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700">
+        <a
+          href="#register"
+          className="bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700 transition-colors"
+        >
           Get Started
-        </button>
-
+        </a>
         <a
           href="#how-it-works"
           className="border border-indigo-600 text-indigo-600 px-6 py-3 rounded-lg hover:bg-indigo-100"
